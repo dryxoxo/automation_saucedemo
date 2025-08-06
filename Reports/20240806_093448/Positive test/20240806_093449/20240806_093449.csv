@@ -1,0 +1,63 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Positive test,Edge Chromium 127,,,06-08-2024 09:35:00,06-08-2024 09:35:46,46.388s,PASSED
+,,,,,,,
+Test Cases/Login/TC-Login-Success-001,Edge Chromium 127,User memasukkan username dan password yang valid,,06-08-2024 09:35:00,06-08-2024 09:35:13,13.202s,PASSED
+openBrowser(url),Edge Chromium 127,,,06-08-2024 09:35:00,06-08-2024 09:35:05,4.245s,PASSED
+maximizeWindow(),Edge Chromium 127,,,06-08-2024 09:35:05,06-08-2024 09:35:05,0.122s,PASSED
+"setText(findTestObject(""login/input_username""), username)",Edge Chromium 127,,,06-08-2024 09:35:05,06-08-2024 09:35:09,3.876s,PASSED
+"setEncryptedText(findTestObject(""login/input_password""), password)",Edge Chromium 127,,,06-08-2024 09:35:09,06-08-2024 09:35:09,0.535s,PASSED
+"click(findTestObject(""login/button_login""))",Edge Chromium 127,,,06-08-2024 09:35:09,06-08-2024 09:35:09,0.450s,PASSED
+"verifyElementPresent(findTestObject(""Products/title_product""), 0)",Edge Chromium 127,,,06-08-2024 09:35:09,06-08-2024 09:35:10,0.492s,PASSED
+delay(3),Edge Chromium 127,,,06-08-2024 09:35:10,06-08-2024 09:35:13,3.047s,PASSED
+,,,,,,,
+Test Cases/Products/TC-Product-AddCart-001,Edge Chromium 127,User ingin menambahkan 1 product ke dalam keranjang,,06-08-2024 09:35:13,06-08-2024 09:35:25,12.454s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 09:35:13,06-08-2024 09:35:23,9.781s,PASSED
+"click(findTestObject(""Products/add_to_chart_produk_1""))",Edge Chromium 127,,,06-08-2024 09:35:23,06-08-2024 09:35:23,0.327s,PASSED
+"verifyElementVisible(findTestObject(""Keranjang/alert_icon""), STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 09:35:23,06-08-2024 09:35:24,0.558s,PASSED
+"verifyElementNotPresent(findTestObject(""Products/add_to_chart_produk_1""), 0)",Edge Chromium 127,,,06-08-2024 09:35:24,06-08-2024 09:35:24,0.445s,PASSED
+"name_product = getText(findTestObject(""Detail Product/title_product""))",Edge Chromium 127,,,06-08-2024 09:35:24,06-08-2024 09:35:25,0.329s,PASSED
+"description_product = getText(findTestObject(""Products/description_product""))",Edge Chromium 127,,,06-08-2024 09:35:25,06-08-2024 09:35:25,0.302s,PASSED
+"product_price = getText(findTestObject(""Products/products_price""))",Edge Chromium 127,,,06-08-2024 09:35:25,06-08-2024 09:35:25,0.362s,PASSED
+data = new java.util.HashMap(),Edge Chromium 127,,,06-08-2024 09:35:25,06-08-2024 09:35:25,0.001s,PASSED
+"data.put(""name_product"", name_product)",Edge Chromium 127,,,06-08-2024 09:35:25,06-08-2024 09:35:25,0.000s,PASSED
+"data.put(""description_product"", description_product)",Edge Chromium 127,,,06-08-2024 09:35:25,06-08-2024 09:35:25,0.000s,PASSED
+"data.put(""product_price"", product_price)",Edge Chromium 127,,,06-08-2024 09:35:25,06-08-2024 09:35:25,0.000s,PASSED
+return data,Edge Chromium 127,,,06-08-2024 09:35:25,06-08-2024 09:35:25,0.000s,PASSED
+,,,,,,,
+Test Cases/Chcekout/TC-Checkout-Success-001,Edge Chromium 127,User Melakukan Checkout 1 barang,,06-08-2024 09:35:25,06-08-2024 09:35:46,20.468s,PASSED
+"data = callTestCase(findTestCase(""Products/TC-Product-AddCart-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 09:35:26,06-08-2024 09:35:38,11.567s,PASSED
+"click(findTestObject(""Keranjang/icon_cart""))",Edge Chromium 127,,,06-08-2024 09:35:38,06-08-2024 09:35:38,0.409s,PASSED
+"name_product_cart = data.get(""name_product"")",Edge Chromium 127,,,06-08-2024 09:35:38,06-08-2024 09:35:38,0.002s,PASSED
+"description_product_cart = data.get(""description_product"")",Edge Chromium 127,,,06-08-2024 09:35:38,06-08-2024 09:35:38,0.001s,PASSED
+"price_product_cart = data.get(""product_price"")",Edge Chromium 127,,,06-08-2024 09:35:38,06-08-2024 09:35:38,0.001s,PASSED
+"click(findTestObject(""Checkout/button_checkout""))",Edge Chromium 127,,,06-08-2024 09:35:38,06-08-2024 09:35:39,0.495s,PASSED
+"setText(findTestObject(""Checkout/input_Checkout Your Information_firstName""), ""nama depan pembeli"")",Edge Chromium 127,,,06-08-2024 09:35:39,06-08-2024 09:35:40,0.779s,PASSED
+"setText(findTestObject(""Checkout/input_Checkout Your Information_lastName""), ""nama belakang pembeli"")",Edge Chromium 127,,,06-08-2024 09:35:40,06-08-2024 09:35:40,0.819s,PASSED
+"setText(findTestObject(""Checkout/input_Checkout Your Information_postalCode""), ""alamat pos"")",Edge Chromium 127,,,06-08-2024 09:35:40,06-08-2024 09:35:43,2.376s,PASSED
+"click(findTestObject(""Checkout/input_continue""))",Edge Chromium 127,,,06-08-2024 09:35:43,06-08-2024 09:35:43,0.482s,PASSED
+"name_overview = getText(findTestObject(""Checkout/name_overview""))",Edge Chromium 127,,,06-08-2024 09:35:43,06-08-2024 09:35:44,0.473s,PASSED
+"description_overview = getText(findTestObject(""Checkout/description_overview""))",Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.349s,PASSED
+"price_overview = getText(findTestObject(""Checkout/price_overview""))",Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.347s,PASSED
+"price_overview_rep = price_overview.replace(""$"", """")",Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.000s,PASSED
+harga_barang = Double.parseDouble(price_overview_rep),Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.009s,PASSED
+println(price_overview_rep),Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.015s,PASSED
+"verifyMatch(name_overview, name_product_cart, false)",Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.012s,PASSED
+"verifyMatch(description_overview, description_product_cart, false)",Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.000s,PASSED
+"verifyMatch(price_overview, price_product_cart, false)",Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:44,0.016s,PASSED
+"item_total = getText(findTestObject(""Checkout/item_total""))",Edge Chromium 127,,,06-08-2024 09:35:44,06-08-2024 09:35:45,0.316s,PASSED
+"item_total_fix = replace(""Item total: $"", """").trim()",Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+price = Double.parseDouble(item_total_fix),Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+assert price == harga_barang,Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.017s,PASSED
+"tax_ori = getText(findTestObject(""Checkout/tax""))",Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.379s,PASSED
+"tax_rep = replace(""Tax: $"", """").trim()",Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+pajak = Double.parseDouble(tax_rep),Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+tax = Math.round(price * 0.08 * 100) / 100,Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.063s,PASSED
+println(tax),Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+assert pajak == tax,Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+total = price + pajak,Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+println(total),Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:45,0.000s,PASSED
+"total_price = getText(findTestObject(""Checkout/total_harga""))",Edge Chromium 127,,,06-08-2024 09:35:45,06-08-2024 09:35:46,0.349s,PASSED
+"total_price_rep = replace(""Total: $"", """").trim()",Edge Chromium 127,,,06-08-2024 09:35:46,06-08-2024 09:35:46,0.000s,PASSED
+total_price_double = Double.parseDouble(total_price_rep),Edge Chromium 127,,,06-08-2024 09:35:46,06-08-2024 09:35:46,0.000s,PASSED
+assert total == total_price_double,Edge Chromium 127,,,06-08-2024 09:35:46,06-08-2024 09:35:46,0.000s,PASSED
+"click(findTestObject(""Checkout/button_Finish""))",Edge Chromium 127,,,06-08-2024 09:35:46,06-08-2024 09:35:46,0.402s,PASSED

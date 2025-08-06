@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Positive test" time="46.388" tests="3" failures="0" errors="0">
+   <testsuite name="Positive test" tests="3" failures="0" errors="0" time="46.388" skipped="0" timestamp="06-08-2024T09:35:00" hostname="91985 - DOCQCBJJ91985L" id="Test Suites/Positive test">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform" value=""/>
+         <property name="logFolder" value="C:\\Users\\User\\Documents\\Dokumen Bagus\\Sauce Demo-20240806T021842Z-001\\Sauce Demo\\Reports\\20240806_093448\\Positive test\\20240806_093449"/>
+         <property name="logFiles" value="C:\\Users\\User\\Documents\\Dokumen Bagus\\Sauce Demo-20240806T021842Z-001\\Sauce Demo\\Reports\\20240806_093448\\Positive test\\20240806_093449\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="91985 - DOCQCBJJ91985L"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="9.1.0.212"/>
+         <property name="browser" value="Edge Chromium 127"/>
+         <property name="hostAddress" value="172.16.66.127"/>
+         <property name="sessionId" value="5ca5b3545fb7d1a9b894fb4135f424f1"/>
+         <property name="seleniumVersion" value="3.141.59"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Login/TC-Login-Success-001" time="13.202" classname="Test Cases/Login/TC-Login-Success-001" status="PASSED">
+         <system-out><![CDATA[06-08-2024T09:35:00 - [TEST_CASE][PASSED] - Test Cases/Login/TC-Login-Success-001: Test Cases/Login/TC-Login-Success-001
+
+06-08-2024T09:35:00 - [TEST_STEP][PASSED] - openBrowser(url): Browser is opened with url: 'https://www.saucedemo.com/'
+
+06-08-2024T09:35:01 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+06-08-2024T09:35:01 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-08-2024T09:35:04 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+06-08-2024T09:35:05 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+06-08-2024T09:35:05 - [MESSAGE][PASSED] - Current window maximized
+
+06-08-2024T09:35:05 - [TEST_STEP][PASSED] - setText(findTestObject("login/input_username"), username): Text 'standard_user' is set on object 'Object Repository/login/input_username'
+
+06-08-2024T09:35:08 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/login/input_username'
+
+06-08-2024T09:35:09 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("login/input_password"), password): Text ****** has been set on object 'Object Repository/login/input_password'
+
+06-08-2024T09:35:09 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/login/input_password'
+
+06-08-2024T09:35:09 - [TEST_STEP][PASSED] - click(findTestObject("login/button_login")): Object: 'Object Repository/login/button_login' is clicked on
+
+06-08-2024T09:35:09 - [MESSAGE][PASSED] - Object: 'Object Repository/login/button_login' is clicked on
+
+06-08-2024T09:35:09 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Products/title_product"), 0): Object 'Object Repository/Products/title_product' is present
+
+06-08-2024T09:35:10 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+06-08-2024T09:35:10 - [MESSAGE][PASSED] - Object 'Object Repository/Products/title_product' is present
+
+06-08-2024T09:35:10 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+06-08-2024T09:35:13 - [MESSAGE][PASSED] - Delayed 3 second(s)]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Products/TC-Product-AddCart-001" time="12.454" classname="Test Cases/Products/TC-Product-AddCart-001" status="PASSED">
+         <system-out><![CDATA[06-08-2024T09:35:13 - [TEST_CASE][PASSED] - Test Cases/Products/TC-Product-AddCart-001: Test Cases/Products/TC-Product-AddCart-001
+
+06-08-2024T09:35:13 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/TC-Login-Success-001"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/TC-Login-Success-001' successfully
+
+06-08-2024T09:35:14 - [TEST_CASE][PASSED] - Test Cases/Login/TC-Login-Success-001: Test Cases/Login/TC-Login-Success-001
+
+06-08-2024T09:35:14 - [TEST_STEP][PASSED] - openBrowser(url): Browser is opened with url: 'https://www.saucedemo.com/'
+
+06-08-2024T09:35:14 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+06-08-2024T09:35:14 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+06-08-2024T09:35:15 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-08-2024T09:35:17 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+06-08-2024T09:35:17 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+06-08-2024T09:35:17 - [MESSAGE][PASSED] - Current window maximized
+
+06-08-2024T09:35:17 - [TEST_STEP][PASSED] - setText(findTestObject("login/input_username"), username): Text 'standard_user' is set on object 'Object Repository/login/input_username'
+
+06-08-2024T09:35:19 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/login/input_username'
+
+06-08-2024T09:35:19 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("login/input_password"), password): Text ****** has been set on object 'Object Repository/login/input_password'
+
+06-08-2024T09:35:19 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/login/input_password'
+
+06-08-2024T09:35:19 - [TEST_STEP][PASSED] - click(findTestObject("login/button_login")): Object: 'Object Repository/login/button_login' is clicked on
+
+06-08-2024T09:35:20 - [MESSAGE][PASSED] - Object: 'Object Repository/login/button_login' is clicked on
+
+06-08-2024T09:35:20 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Products/title_product"), 0): Object 'Object Repository/Products/title_product' is present
+
+06-08-2024T09:35:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+06-08-2024T09:35:20 - [MESSAGE][PASSED] - Object 'Object Repository/Products/title_product' is present
+
+06-08-2024T09:35:20 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+06-08-2024T09:35:23 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+06-08-2024T09:35:23 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/TC-Login-Success-001' successfully
+
+06-08-2024T09:35:23 - [TEST_STEP][PASSED] - click(findTestObject("Products/add_to_chart_produk_1")): Object: 'Object Repository/Products/add_to_chart_produk_1' is clicked on
+
+06-08-2024T09:35:23 - [MESSAGE][PASSED] - Object: 'Object Repository/Products/add_to_chart_produk_1' is clicked on
+
+06-08-2024T09:35:23 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Keranjang/alert_icon"), STOP_ON_FAILURE): Object 'Object Repository/Keranjang/alert_icon' is visible
+
+06-08-2024T09:35:24 - [MESSAGE][PASSED] - Object 'Object Repository/Keranjang/alert_icon' is visible
+
+06-08-2024T09:35:24 - [TEST_STEP][PASSED] - verifyElementNotPresent(findTestObject("Products/add_to_chart_produk_1"), 0): Web element with id: 'Object Repository/Products/add_to_chart_produk_1' located by 'By.xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' is not present after '30' second(s)
+
+06-08-2024T09:35:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+06-08-2024T09:35:24 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Products/add_to_chart_produk_1' located by 'By.xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' is not present after '30' second(s)
+
+06-08-2024T09:35:24 - [TEST_STEP][PASSED] - name_product = getText(findTestObject("Detail Product/title_product")): Text of object 'Object Repository/Detail Product/title_product' is: 'Sauce Labs Backpack'
+
+06-08-2024T09:35:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Detail Product/title_product' is: 'Sauce Labs Backpack'
+
+06-08-2024T09:35:25 - [TEST_STEP][PASSED] - description_product = getText(findTestObject("Products/description_product")): Text of object 'Object Repository/Products/description_product' is: 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.'
+
+06-08-2024T09:35:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Products/description_product' is: 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.'
+
+06-08-2024T09:35:25 - [TEST_STEP][PASSED] - product_price = getText(findTestObject("Products/products_price")): Text of object 'Object Repository/Products/products_price' is: '$29.99'
+
+06-08-2024T09:35:25 - [MESSAGE][PASSED] - Text of object 'Object Repository/Products/products_price' is: '$29.99'
+
+06-08-2024T09:35:25 - [TEST_STEP][PASSED] - data = new java.util.HashMap(): null
+
+06-08-2024T09:35:25 - [TEST_STEP][PASSED] - data.put("name_product", name_product): null
+
+06-08-2024T09:35:25 - [TEST_STEP][PASSED] - data.put("description_product", description_product): null
+
+06-08-2024T09:35:25 - [TEST_STEP][PASSED] - data.put("product_price", product_price): null
+
+06-08-2024T09:35:25 - [TEST_STEP][PASSED] - return data: null]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Chcekout/TC-Checkout-Success-001" time="20.468" classname="Test Cases/Chcekout/TC-Checkout-Success-001" status="PASSED">
+         <system-out><![CDATA[06-08-2024T09:35:25 - [TEST_CASE][PASSED] - Test Cases/Chcekout/TC-Checkout-Success-001: Test Cases/Chcekout/TC-Checkout-Success-001
+
+06-08-2024T09:35:26 - [TEST_STEP][PASSED] - data = callTestCase(findTestCase("Products/TC-Product-AddCart-001"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Products/TC-Product-AddCart-001' successfully
+
+06-08-2024T09:35:26 - [TEST_CASE][PASSED] - Test Cases/Products/TC-Product-AddCart-001: Test Cases/Products/TC-Product-AddCart-001
+
+06-08-2024T09:35:26 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login/TC-Login-Success-001"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login/TC-Login-Success-001' successfully
+
+06-08-2024T09:35:26 - [TEST_CASE][PASSED] - Test Cases/Login/TC-Login-Success-001: Test Cases/Login/TC-Login-Success-001
+
+06-08-2024T09:35:27 - [TEST_STEP][PASSED] - openBrowser(url): Browser is opened with url: 'https://www.saucedemo.com/'
+
+06-08-2024T09:35:27 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+06-08-2024T09:35:27 - [MESSAGE][INFO] - Starting 'Edge Chromium' driver
+
+06-08-2024T09:35:27 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+06-08-2024T09:35:29 - [MESSAGE][PASSED] - Browser is opened with url: 'https://www.saucedemo.com/'
+
+06-08-2024T09:35:29 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+06-08-2024T09:35:29 - [MESSAGE][PASSED] - Current window maximized
+
+06-08-2024T09:35:29 - [TEST_STEP][PASSED] - setText(findTestObject("login/input_username"), username): Text 'standard_user' is set on object 'Object Repository/login/input_username'
+
+06-08-2024T09:35:31 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/login/input_username'
+
+06-08-2024T09:35:31 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("login/input_password"), password): Text ****** has been set on object 'Object Repository/login/input_password'
+
+06-08-2024T09:35:32 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/login/input_password'
+
+06-08-2024T09:35:32 - [TEST_STEP][PASSED] - click(findTestObject("login/button_login")): Object: 'Object Repository/login/button_login' is clicked on
+
+06-08-2024T09:35:32 - [MESSAGE][PASSED] - Object: 'Object Repository/login/button_login' is clicked on
+
+06-08-2024T09:35:32 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Products/title_product"), 0): Object 'Object Repository/Products/title_product' is present
+
+06-08-2024T09:35:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+06-08-2024T09:35:33 - [MESSAGE][PASSED] - Object 'Object Repository/Products/title_product' is present
+
+06-08-2024T09:35:33 - [TEST_STEP][PASSED] - delay(3): Delayed 3 second(s)
+
+06-08-2024T09:35:36 - [MESSAGE][PASSED] - Delayed 3 second(s)
+
+06-08-2024T09:35:36 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login/TC-Login-Success-001' successfully
+
+06-08-2024T09:35:36 - [TEST_STEP][PASSED] - click(findTestObject("Products/add_to_chart_produk_1")): Object: 'Object Repository/Products/add_to_chart_produk_1' is clicked on
+
+06-08-2024T09:35:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Products/add_to_chart_produk_1' is clicked on
+
+06-08-2024T09:35:36 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Keranjang/alert_icon"), STOP_ON_FAILURE): Object 'Object Repository/Keranjang/alert_icon' is visible
+
+06-08-2024T09:35:36 - [MESSAGE][PASSED] - Object 'Object Repository/Keranjang/alert_icon' is visible
+
+06-08-2024T09:35:36 - [TEST_STEP][PASSED] - verifyElementNotPresent(findTestObject("Products/add_to_chart_produk_1"), 0): Web element with id: 'Object Repository/Products/add_to_chart_produk_1' located by 'By.xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' is not present after '30' second(s)
+
+06-08-2024T09:35:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+06-08-2024T09:35:37 - [MESSAGE][PASSED] - Web element with id: 'Object Repository/Products/add_to_chart_produk_1' located by 'By.xpath: //*[@id="add-to-cart-sauce-labs-backpack"]' is not present after '30' second(s)
+
+06-08-2024T09:35:37 - [TEST_STEP][PASSED] - name_product = getText(findTestObject("Detail Product/title_product")): Text of object 'Object Repository/Detail Product/title_product' is: 'Sauce Labs Backpack'
+
+06-08-2024T09:35:37 - [MESSAGE][PASSED] - Text of object 'Object Repository/Detail Product/title_product' is: 'Sauce Labs Backpack'
+
+06-08-2024T09:35:37 - [TEST_STEP][PASSED] - description_product = getText(findTestObject("Products/description_product")): Text of object 'Object Repository/Products/description_product' is: 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.'
+
+06-08-2024T09:35:37 - [MESSAGE][PASSED] - Text of object 'Object Repository/Products/description_product' is: 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.'
+
+06-08-2024T09:35:37 - [TEST_STEP][PASSED] - product_price = getText(findTestObject("Products/products_price")): Text of object 'Object Repository/Products/products_price' is: '$29.99'
+
+06-08-2024T09:35:38 - [MESSAGE][PASSED] - Text of object 'Object Repository/Products/products_price' is: '$29.99'
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - data = new java.util.HashMap(): null
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - data.put("name_product", name_product): null
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - data.put("description_product", description_product): null
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - data.put("product_price", product_price): null
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - return data: null
+
+06-08-2024T09:35:38 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Products/TC-Product-AddCart-001' successfully
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - click(findTestObject("Keranjang/icon_cart")): Object: 'Object Repository/Keranjang/icon_cart' is clicked on
+
+06-08-2024T09:35:38 - [MESSAGE][PASSED] - Object: 'Object Repository/Keranjang/icon_cart' is clicked on
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - name_product_cart = data.get("name_product"): null
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - description_product_cart = data.get("description_product"): null
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - price_product_cart = data.get("product_price"): null
+
+06-08-2024T09:35:38 - [TEST_STEP][PASSED] - click(findTestObject("Checkout/button_checkout")): Object: 'Object Repository/Checkout/button_checkout' is clicked on
+
+06-08-2024T09:35:39 - [MESSAGE][PASSED] - Object: 'Object Repository/Checkout/button_checkout' is clicked on
+
+06-08-2024T09:35:39 - [TEST_STEP][PASSED] - setText(findTestObject("Checkout/input_Checkout Your Information_firstName"), "nama depan pembeli"): Text 'nama depan pembeli' is set on object 'Object Repository/Checkout/input_Checkout Your Information_firstName'
+
+06-08-2024T09:35:40 - [MESSAGE][PASSED] - Text 'nama depan pembeli' is set on object 'Object Repository/Checkout/input_Checkout Your Information_firstName'
+
+06-08-2024T09:35:40 - [TEST_STEP][PASSED] - setText(findTestObject("Checkout/input_Checkout Your Information_lastName"), "nama belakang pembeli"): Text 'nama belakang pembeli' is set on object 'Object Repository/Checkout/input_Checkout Your Information_lastName'
+
+06-08-2024T09:35:40 - [MESSAGE][PASSED] - Text 'nama belakang pembeli' is set on object 'Object Repository/Checkout/input_Checkout Your Information_lastName'
+
+06-08-2024T09:35:40 - [TEST_STEP][PASSED] - setText(findTestObject("Checkout/input_Checkout Your Information_postalCode"), "alamat pos"): Text 'alamat pos' is set on object 'Object Repository/Checkout/input_Checkout Your Information_postalCode'
+
+06-08-2024T09:35:43 - [MESSAGE][PASSED] - Text 'alamat pos' is set on object 'Object Repository/Checkout/input_Checkout Your Information_postalCode'
+
+06-08-2024T09:35:43 - [TEST_STEP][PASSED] - click(findTestObject("Checkout/input_continue")): Object: 'Object Repository/Checkout/input_continue' is clicked on
+
+06-08-2024T09:35:43 - [MESSAGE][PASSED] - Object: 'Object Repository/Checkout/input_continue' is clicked on
+
+06-08-2024T09:35:43 - [TEST_STEP][PASSED] - name_overview = getText(findTestObject("Checkout/name_overview")): Text of object 'Object Repository/Checkout/name_overview' is: 'Sauce Labs Backpack'
+
+06-08-2024T09:35:44 - [MESSAGE][PASSED] - Text of object 'Object Repository/Checkout/name_overview' is: 'Sauce Labs Backpack'
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - description_overview = getText(findTestObject("Checkout/description_overview")): Text of object 'Object Repository/Checkout/description_overview' is: 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.'
+
+06-08-2024T09:35:44 - [MESSAGE][PASSED] - Text of object 'Object Repository/Checkout/description_overview' is: 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.'
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - price_overview = getText(findTestObject("Checkout/price_overview")): Text of object 'Object Repository/Checkout/price_overview' is: '$29.99'
+
+06-08-2024T09:35:44 - [MESSAGE][PASSED] - Text of object 'Object Repository/Checkout/price_overview' is: '$29.99'
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - price_overview_rep = price_overview.replace("$", ""): null
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - harga_barang = Double.parseDouble(price_overview_rep): null
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - println(price_overview_rep): null
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - verifyMatch(name_overview, name_product_cart, false): Actual text 'Sauce Labs Backpack' and expected text 'Sauce Labs Backpack' are matched 
+
+06-08-2024T09:35:44 - [MESSAGE][PASSED] - Actual text 'Sauce Labs Backpack' and expected text 'Sauce Labs Backpack' are matched 
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - verifyMatch(description_overview, description_product_cart, false): Actual text 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.' and expected text 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.' are matched 
+
+06-08-2024T09:35:44 - [MESSAGE][PASSED] - Actual text 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.' and expected text 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.' are matched 
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - verifyMatch(price_overview, price_product_cart, false): Actual text '$29.99' and expected text '$29.99' are matched 
+
+06-08-2024T09:35:44 - [MESSAGE][PASSED] - Actual text '$29.99' and expected text '$29.99' are matched 
+
+06-08-2024T09:35:44 - [TEST_STEP][PASSED] - item_total = getText(findTestObject("Checkout/item_total")): Text of object 'Object Repository/Checkout/item_total' is: 'Item total: $29.99'
+
+06-08-2024T09:35:45 - [MESSAGE][PASSED] - Text of object 'Object Repository/Checkout/item_total' is: 'Item total: $29.99'
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - item_total_fix = replace("Item total: $", "").trim(): null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - price = Double.parseDouble(item_total_fix): null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - assert price == harga_barang: null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - tax_ori = getText(findTestObject("Checkout/tax")): Text of object 'Object Repository/Checkout/tax' is: 'Tax: $2.40'
+
+06-08-2024T09:35:45 - [MESSAGE][PASSED] - Text of object 'Object Repository/Checkout/tax' is: 'Tax: $2.40'
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - tax_rep = replace("Tax: $", "").trim(): null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - pajak = Double.parseDouble(tax_rep): null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - tax = Math.round(price * 0.08 * 100) / 100: null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - println(tax): null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - assert pajak == tax: null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - total = price + pajak: null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - println(total): null
+
+06-08-2024T09:35:45 - [TEST_STEP][PASSED] - total_price = getText(findTestObject("Checkout/total_harga")): Text of object 'Object Repository/Checkout/total_harga' is: 'Total: $32.39'
+
+06-08-2024T09:35:46 - [MESSAGE][PASSED] - Text of object 'Object Repository/Checkout/total_harga' is: 'Total: $32.39'
+
+06-08-2024T09:35:46 - [TEST_STEP][PASSED] - total_price_rep = replace("Total: $", "").trim(): null
+
+06-08-2024T09:35:46 - [TEST_STEP][PASSED] - total_price_double = Double.parseDouble(total_price_rep): null
+
+06-08-2024T09:35:46 - [TEST_STEP][PASSED] - assert total == total_price_double: null
+
+06-08-2024T09:35:46 - [TEST_STEP][PASSED] - click(findTestObject("Checkout/button_Finish")): Object: 'Object Repository/Checkout/button_Finish' is clicked on
+
+06-08-2024T09:35:46 - [MESSAGE][PASSED] - Object: 'Object Repository/Checkout/button_Finish' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[06-08-2024T09:35:00 - [TEST_SUITE][PASSED] - Positive test: Test Cases/Chcekout/TC-Checkout-Success-001]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

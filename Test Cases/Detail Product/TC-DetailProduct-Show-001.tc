@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>User ingin menampilkan Detail Products</description>
+   <name>TC-DetailProduct-Show-001</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f109d092-2ed9-4727-adc9-9134928cfd63</testCaseGuid>
+</TestCaseEntity>

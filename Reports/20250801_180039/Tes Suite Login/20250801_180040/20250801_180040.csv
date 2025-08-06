@@ -1,0 +1,52 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Tes Suite Login,Firefox 141.0,,,01-08-2025 18:00:42,01-08-2025 18:01:57,1m - 15.230s,FAILED
+,,,,,,,
+Test Cases/Login/TC-Login-Failed-001,Firefox 141.0,User login dengan menggunakan username dan password yang invalid.,,01-08-2025 18:00:42,01-08-2025 18:01:15,33.664s,FAILED
+"DATA BINDING - {""(Default) usern..."":""danty"",""(Default) passw..."":""tSupps0lC3o\u003d""}",,,,,,,
+openBrowser(url),Firefox 141.0,,,01-08-2025 18:00:42,01-08-2025 18:00:46,4.594s,PASSED
+maximizeWindow(),Firefox 141.0,,,01-08-2025 18:00:46,01-08-2025 18:00:47,0.741s,PASSED
+"setText(findTestObject(""login/input_username""), username)",Firefox 141.0,,,01-08-2025 18:00:47,01-08-2025 18:00:48,1.025s,PASSED
+"setEncryptedText(findTestObject(""login/input_password""), password)",Firefox 141.0,,,01-08-2025 18:00:48,01-08-2025 18:00:48,0.268s,PASSED
+"click(findTestObject(""login/button_login""))",Firefox 141.0,,,01-08-2025 18:00:48,01-08-2025 18:00:49,0.314s,PASSED
+"verifyElementText(findTestObject(""login/error_message_""), ""Epic sadface: Username and password do not match any user in this service"")",Firefox 141.0,,,01-08-2025 18:00:49,01-08-2025 18:01:15,26.589s,FAILED
+,,,,,,,
+Test Cases/Login/TC-Login-Failed-002,Firefox 141.0,User login hanya menggunakan Username,,01-08-2025 18:01:15,01-08-2025 18:01:21,5.363s,FAILED
+"DATA BINDING - {""(Default) usern..."":""standard_user""}",,,,,,,
+openBrowser(url),Firefox 141.0,,,01-08-2025 18:01:15,01-08-2025 18:01:18,2.746s,PASSED
+maximizeWindow(),Firefox 141.0,,,01-08-2025 18:01:18,01-08-2025 18:01:19,0.608s,PASSED
+"setText(findTestObject(""login/input_username""), username)",Firefox 141.0,,,01-08-2025 18:01:19,01-08-2025 18:01:20,1.082s,PASSED
+"click(findTestObject(""login/button_login""))",Firefox 141.0,,,01-08-2025 18:01:20,01-08-2025 18:01:20,0.323s,PASSED
+"verifyElementText(findTestObject(""login/error_message_""), ""Login failed! Please ensure the password are valid."")",Firefox 141.0,,,01-08-2025 18:01:20,01-08-2025 18:01:21,0.557s,FAILED
+,,,,,,,
+Test Cases/Login/TC-Login-Failed-003,Firefox 141.0,User hanya login menggunakan password yang valid saja tidak menyertakan username,,01-08-2025 18:01:21,01-08-2025 18:01:26,5.290s,PASSED
+"DATA BINDING - {""(Default) passw..."":""qcu24s4901FyWDTwXGr6XA\u003d\u003d""}",,,,,,,
+openBrowser(url),Firefox 141.0,,,01-08-2025 18:01:21,01-08-2025 18:01:24,3.184s,PASSED
+maximizeWindow(),Firefox 141.0,,,01-08-2025 18:01:24,01-08-2025 18:01:25,0.614s,PASSED
+"setEncryptedText(findTestObject(""login/input_password""), password)",Firefox 141.0,,,01-08-2025 18:01:25,01-08-2025 18:01:25,0.703s,PASSED
+"click(findTestObject(""login/button_login""))",Firefox 141.0,,,01-08-2025 18:01:25,01-08-2025 18:01:26,0.307s,PASSED
+"verifyElementText(findTestObject(""login/error_message_""), ""Epic sadface: Username is required"")",Firefox 141.0,,,01-08-2025 18:01:26,01-08-2025 18:01:26,0.445s,PASSED
+,,,,,,,
+Test Cases/Login/TC-Login-Failed-004,Firefox 141.0,User ketika user login tidak menggunakan password dan username,,01-08-2025 18:01:26,01-08-2025 18:01:31,5.181s,PASSED
+openBrowser(url),Firefox 141.0,,,01-08-2025 18:01:26,01-08-2025 18:01:29,3.208s,PASSED
+maximizeWindow(),Firefox 141.0,,,01-08-2025 18:01:29,01-08-2025 18:01:30,0.616s,PASSED
+"click(findTestObject(""login/button_login""))",Firefox 141.0,,,01-08-2025 18:01:30,01-08-2025 18:01:31,0.862s,PASSED
+"verifyElementText(findTestObject(""login/error_message_""), ""Epic sadface: Username is required"")",Firefox 141.0,,,01-08-2025 18:01:31,01-08-2025 18:01:31,0.460s,PASSED
+,,,,,,,
+Test Cases/Login/TC-Login-Locked-001,Firefox 141.0,User login dengan akun username yang terblokir,,01-08-2025 18:01:31,01-08-2025 18:01:48,16.821s,FAILED
+"DATA BINDING - {""(Default) usern..."":""locked_user_out"",""(Default) passw..."":""qcu24s4901FyWDTwXGr6XA\u003d\u003d""}",,,,,,,
+openBrowser(url),Firefox 141.0,,,01-08-2025 18:01:31,01-08-2025 18:01:34,2.793s,PASSED
+maximizeWindow(),Firefox 141.0,,,01-08-2025 18:01:34,01-08-2025 18:01:35,0.607s,PASSED
+"setText(findTestObject(""login/input_username""), ""locked_out_user"")",Firefox 141.0,,,01-08-2025 18:01:35,01-08-2025 18:01:36,1.153s,PASSED
+"setEncryptedText(findTestObject(""login/input_password""), ""qcu24s4901FyWDTwXGr6XA=="")",Firefox 141.0,,,01-08-2025 18:01:36,01-08-2025 18:01:36,0.251s,PASSED
+"click(findTestObject(""login/button_login""))",Firefox 141.0,,,01-08-2025 18:01:36,01-08-2025 18:01:36,0.332s,PASSED
+"verifyElementText(findTestObject(""login/error_message_user_locked_out""), ""Epic sadface: Sorry, this user has been locked out."")",Firefox 141.0,,,01-08-2025 18:01:36,01-08-2025 18:01:48,11.636s,FAILED
+,,,,,,,
+Test Cases/Login/TC-Login-Success-001,Firefox 141.0,User memasukkan username dan password yang valid,,01-08-2025 18:01:48,01-08-2025 18:01:57,8.808s,PASSED
+"DATA BINDING - {""(Default) usern..."":""standard_user"",""(Default) passw..."":""qcu24s4901FyWDTwXGr6XA\u003d\u003d""}",,,,,,,
+openBrowser(url),Firefox 141.0,,,01-08-2025 18:01:48,01-08-2025 18:01:51,2.995s,PASSED
+maximizeWindow(),Firefox 141.0,,,01-08-2025 18:01:51,01-08-2025 18:01:52,0.651s,PASSED
+"setText(findTestObject(""login/input_username""), username)",Firefox 141.0,,,01-08-2025 18:01:52,01-08-2025 18:01:53,1.144s,PASSED
+"setEncryptedText(findTestObject(""login/input_password""), password)",Firefox 141.0,,,01-08-2025 18:01:53,01-08-2025 18:01:53,0.247s,PASSED
+"click(findTestObject(""login/button_login""))",Firefox 141.0,,,01-08-2025 18:01:53,01-08-2025 18:01:53,0.341s,PASSED
+"verifyElementPresent(findTestObject(""Products/title_product""), 0)",Firefox 141.0,,,01-08-2025 18:01:53,01-08-2025 18:01:54,0.356s,PASSED
+delay(3),Firefox 141.0,,,01-08-2025 18:01:54,01-08-2025 18:01:57,3.023s,PASSED

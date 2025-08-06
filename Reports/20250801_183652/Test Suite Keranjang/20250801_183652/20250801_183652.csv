@@ -1,0 +1,59 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Test Suite Keranjang,Firefox 141.0,,,01-08-2025 18:36:53,01-08-2025 18:38:12,1m - 18.978s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Nav-001,Firefox 141.0,user klik buttom Continue shoping,,01-08-2025 18:36:53,01-08-2025 18:37:08,14.605s,PASSED
+"callTestCase(findTestCase(""Keranjang/TC-Cart-Show-002""), [:], STOP_ON_FAILURE)",Firefox 141.0,,,01-08-2025 18:36:54,01-08-2025 18:37:07,13.729s,PASSED
+"click(findTestObject(""Keranjang/button_continue_shopping""))",Firefox 141.0,,,01-08-2025 18:37:07,01-08-2025 18:37:08,0.301s,PASSED
+"verifyElementPresent(findTestObject(""Products/title_product""), 0)",Firefox 141.0,,,01-08-2025 18:37:08,01-08-2025 18:37:08,0.458s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Nav-002,Firefox 141.0,User ingin melihat product yang telah ditambahkan ke dalam keranjang,,01-08-2025 18:37:08,01-08-2025 18:37:21,13.282s,PASSED
+"data = callTestCase(findTestCase(""Keranjang/TC-Cart-Show-002""), [:], STOP_ON_FAILURE)",Firefox 141.0,,,01-08-2025 18:37:08,01-08-2025 18:37:20,11.971s,PASSED
+"name_product_cart = data.get(""name_product"")",Firefox 141.0,,,01-08-2025 18:37:20,01-08-2025 18:37:20,0.001s,PASSED
+"description_product_cart = data.get(""description_product"")",Firefox 141.0,,,01-08-2025 18:37:20,01-08-2025 18:37:20,0.002s,PASSED
+"price_product_cart = data.get(""product_price"")",Firefox 141.0,,,01-08-2025 18:37:20,01-08-2025 18:37:20,0.001s,PASSED
+"click(findTestObject(""Keranjang/title_product""))",Firefox 141.0,,,01-08-2025 18:37:20,01-08-2025 18:37:20,0.294s,PASSED
+"detail_name_product = getText(findTestObject(""Detail Product/detail_name_product""))",Firefox 141.0,,,01-08-2025 18:37:20,01-08-2025 18:37:21,0.458s,PASSED
+"detail_description_product = getText(findTestObject(""Products/detail_description_product""))",Firefox 141.0,,,01-08-2025 18:37:21,01-08-2025 18:37:21,0.256s,PASSED
+"detail_price_product = getText(findTestObject(""Products/detail_product_price""))",Firefox 141.0,,,01-08-2025 18:37:21,01-08-2025 18:37:21,0.248s,PASSED
+"verifyMatch(detail_name_product, name_product_cart, false)",Firefox 141.0,,,01-08-2025 18:37:21,01-08-2025 18:37:21,0.003s,PASSED
+"verifyMatch(detail_description_product, description_product_cart, false)",Firefox 141.0,,,01-08-2025 18:37:21,01-08-2025 18:37:21,0.003s,PASSED
+"verifyMatch(detail_price_product, price_product_cart, false)",Firefox 141.0,,,01-08-2025 18:37:21,01-08-2025 18:37:21,0.002s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Remove-001,Firefox 141.0,User meremove product pada keranjang,,01-08-2025 18:37:21,01-08-2025 18:37:34,12.531s,PASSED
+"callTestCase(findTestCase(""Keranjang/TC-Cart-Show-002""), [:], STOP_ON_FAILURE)",Firefox 141.0,,,01-08-2025 18:37:21,01-08-2025 18:37:34,12.194s,PASSED
+"click(findTestObject(""Keranjang/remove_button_from_cart""))",Firefox 141.0,,,01-08-2025 18:37:34,01-08-2025 18:37:34,0.304s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Show-001,Firefox 141.0,User can access cart page,,01-08-2025 18:37:34,01-08-2025 18:37:44,9.681s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Firefox 141.0,,,01-08-2025 18:37:34,01-08-2025 18:37:43,8.666s,PASSED
+"click(findTestObject(""Keranjang/icon_cart""))",Firefox 141.0,,,01-08-2025 18:37:43,01-08-2025 18:37:43,0.293s,PASSED
+"verifyElementVisible(findTestObject(""Checkout/button_checkout""))",Firefox 141.0,,,01-08-2025 18:37:43,01-08-2025 18:37:43,0.455s,PASSED
+"verifyElementVisible(findTestObject(""Keranjang/button_continue_shopping""))",Firefox 141.0,,,01-08-2025 18:37:43,01-08-2025 18:37:44,0.238s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Show-002,Firefox 141.0,"User can access cart page after ""add to cart"" 1 product",,01-08-2025 18:37:44,01-08-2025 18:37:57,13.452s,PASSED
+"data_cart = callTestCase(findTestCase(""Products/TC-Product-AddCart-001""), [:], STOP_ON_FAILURE)",Firefox 141.0,,,01-08-2025 18:37:44,01-08-2025 18:37:56,12.199s,PASSED
+"click(findTestObject(""Keranjang/icon_cart""))",Firefox 141.0,,,01-08-2025 18:37:56,01-08-2025 18:37:56,0.292s,PASSED
+"name_product_cart = getText(findTestObject(""Keranjang/name_product_cart""))",Firefox 141.0,,,01-08-2025 18:37:56,01-08-2025 18:37:56,0.453s,PASSED
+"description_product_cart = getText(findTestObject(""Keranjang/description_product_cart""))",Firefox 141.0,,,01-08-2025 18:37:56,01-08-2025 18:37:57,0.244s,PASSED
+"product_price_cart = getText(findTestObject(""Keranjang/product_price_cart""))",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.248s,PASSED
+"nama_product = data_cart.get(""name_product"")",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.000s,PASSED
+"deskripsi_produk = data_cart.get(""description_product"")",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.000s,PASSED
+"harga_produk = data_cart.get(""product_price"")",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.000s,PASSED
+"verifyMatch(name_product_cart, nama_product, false)",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.001s,PASSED
+"verifyMatch(description_product_cart, deskripsi_produk, false)",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.001s,PASSED
+"verifyMatch(product_price_cart, harga_produk, false)",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.001s,PASSED
+return data_cart,Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:37:57,0.000s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Show-003,Firefox 141.0,"User can access cart page after ""add to cart"" 2 products",,01-08-2025 18:37:57,01-08-2025 18:38:12,15.339s,PASSED
+"data = callTestCase(findTestCase(""Products/TC-Product-AddCart-002""), [:], STOP_ON_FAILURE)",Firefox 141.0,,,01-08-2025 18:37:57,01-08-2025 18:38:11,13.929s,PASSED
+"click(findTestObject(""Keranjang/icon_cart""))",Firefox 141.0,,,01-08-2025 18:38:11,01-08-2025 18:38:11,0.346s,PASSED
+"name_product_list = findWebElements(findTestObject(""Object Repository/Keranjang/product_list_cart""), 10)",Firefox 141.0,,,01-08-2025 18:38:11,01-08-2025 18:38:12,0.440s,PASSED
+"description_product_list = findWebElements(findTestObject(""Object Repository/Keranjang/description_product_list""), 10)",Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.243s,PASSED
+"price_product_list = findWebElements(findTestObject(""Object Repository/Keranjang/price_product_price""), 10)",Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.225s,PASSED
+defult_name_product_list = new java.util.ArrayList(),Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.000s,PASSED
+defult_description_product_list = new java.util.ArrayList(),Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.001s,PASSED
+defult_price_product_list = new java.util.ArrayList(),Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.000s,PASSED
+"for ([i = 0, i < name_product_list.size(), (i++)])",Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.053s,PASSED
+"assert data.get(""name_product_list"") == defult_name_product_list",Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.001s,PASSED
+"assert data.get(""description_product_list"") == defult_description_product_list",Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.001s,PASSED
+"assert data.get(""price_product_list"") == defult_price_product_list",Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.001s,PASSED
+return data,Firefox 141.0,,,01-08-2025 18:38:12,01-08-2025 18:38:12,0.000s,PASSED

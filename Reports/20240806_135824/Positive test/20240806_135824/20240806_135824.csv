@@ -1,0 +1,144 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Positive test,Edge Chromium 127,,,06-08-2024 13:58:35,06-08-2024 14:01:58,3m - 23.102s,PASSED
+,,,,,,,
+Test Cases/Login/TC-Login-Success-001,Edge Chromium 127,User memasukkan username dan password yang valid,,06-08-2024 13:58:35,06-08-2024 13:58:50,15.469s,PASSED
+openBrowser(url),Edge Chromium 127,,,06-08-2024 13:58:35,06-08-2024 13:58:42,6.739s,PASSED
+maximizeWindow(),Edge Chromium 127,,,06-08-2024 13:58:42,06-08-2024 13:58:42,0.150s,PASSED
+"setText(findTestObject(""login/input_username""), username)",Edge Chromium 127,,,06-08-2024 13:58:42,06-08-2024 13:58:46,3.465s,PASSED
+"setEncryptedText(findTestObject(""login/input_password""), password)",Edge Chromium 127,,,06-08-2024 13:58:46,06-08-2024 13:58:46,0.541s,PASSED
+"click(findTestObject(""login/button_login""))",Edge Chromium 127,,,06-08-2024 13:58:46,06-08-2024 13:58:47,0.522s,PASSED
+"verifyElementPresent(findTestObject(""Products/title_product""), 0)",Edge Chromium 127,,,06-08-2024 13:58:47,06-08-2024 13:58:47,0.419s,PASSED
+delay(3),Edge Chromium 127,,,06-08-2024 13:58:47,06-08-2024 13:58:50,3.052s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Show-001,Edge Chromium 127,User can access cart page,,06-08-2024 13:58:50,06-08-2024 13:59:06,15.191s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 13:58:51,06-08-2024 13:59:04,13.793s,PASSED
+"click(findTestObject(""Keranjang/icon_cart""))",Edge Chromium 127,,,06-08-2024 13:59:04,06-08-2024 13:59:05,0.377s,PASSED
+"verifyElementVisible(findTestObject(""Checkout/button_checkout""))",Edge Chromium 127,,,06-08-2024 13:59:05,06-08-2024 13:59:05,0.465s,PASSED
+"verifyElementVisible(findTestObject(""Keranjang/button_continue_shopping""))",Edge Chromium 127,,,06-08-2024 13:59:05,06-08-2024 13:59:06,0.319s,PASSED
+,,,,,,,
+Test Cases/Chcekout/TC-Checkout-Success-001,Edge Chromium 127,User Melakukan Checkout 1 barang,,06-08-2024 13:59:06,06-08-2024 13:59:30,24.466s,PASSED
+"data = callTestCase(findTestCase(""Products/TC-Product-AddCart-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 13:59:06,06-08-2024 13:59:21,15.376s,PASSED
+"click(findTestObject(""Keranjang/icon_cart""))",Edge Chromium 127,,,06-08-2024 13:59:21,06-08-2024 13:59:22,0.443s,PASSED
+"name_product_cart = data.get(""name_product"")",Edge Chromium 127,,,06-08-2024 13:59:22,06-08-2024 13:59:22,0.005s,PASSED
+"description_product_cart = data.get(""description_product"")",Edge Chromium 127,,,06-08-2024 13:59:22,06-08-2024 13:59:22,0.003s,PASSED
+"price_product_cart = data.get(""product_price"")",Edge Chromium 127,,,06-08-2024 13:59:22,06-08-2024 13:59:22,0.003s,PASSED
+"click(findTestObject(""Checkout/button_checkout""))",Edge Chromium 127,,,06-08-2024 13:59:22,06-08-2024 13:59:22,0.514s,PASSED
+"setText(findTestObject(""Checkout/input_Checkout Your Information_firstName""), ""nama depan pembeli"")",Edge Chromium 127,,,06-08-2024 13:59:22,06-08-2024 13:59:23,0.903s,PASSED
+"setText(findTestObject(""Checkout/input_Checkout Your Information_lastName""), ""nama belakang pembeli"")",Edge Chromium 127,,,06-08-2024 13:59:23,06-08-2024 13:59:26,2.386s,PASSED
+"setText(findTestObject(""Checkout/input_Checkout Your Information_postalCode""), ""alamat pos"")",Edge Chromium 127,,,06-08-2024 13:59:26,06-08-2024 13:59:27,0.830s,PASSED
+"click(findTestObject(""Checkout/input_continue""))",Edge Chromium 127,,,06-08-2024 13:59:27,06-08-2024 13:59:27,0.518s,PASSED
+"name_overview = getText(findTestObject(""Checkout/name_overview""))",Edge Chromium 127,,,06-08-2024 13:59:27,06-08-2024 13:59:28,0.463s,PASSED
+"description_overview = getText(findTestObject(""Checkout/description_overview""))",Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.362s,PASSED
+"price_overview = getText(findTestObject(""Checkout/price_overview""))",Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.355s,PASSED
+"price_overview_rep = price_overview.replace(""$"", """")",Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.008s,PASSED
+harga_barang = Double.parseDouble(price_overview_rep),Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.017s,PASSED
+println(price_overview_rep),Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.009s,PASSED
+"verifyMatch(name_overview, name_product_cart, false)",Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.030s,PASSED
+"verifyMatch(description_overview, description_product_cart, false)",Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.005s,PASSED
+"verifyMatch(price_overview, price_product_cart, false)",Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:28,0.005s,PASSED
+"item_total = getText(findTestObject(""Checkout/item_total""))",Edge Chromium 127,,,06-08-2024 13:59:28,06-08-2024 13:59:29,0.395s,PASSED
+"item_total_fix = replace(""Item total: $"", """").trim()",Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.003s,PASSED
+price = Double.parseDouble(item_total_fix),Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.002s,PASSED
+assert price == harga_barang,Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.005s,PASSED
+"tax_ori = getText(findTestObject(""Checkout/tax""))",Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.372s,PASSED
+"tax_rep = replace(""Tax: $"", """").trim()",Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.001s,PASSED
+pajak = Double.parseDouble(tax_rep),Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.002s,PASSED
+tax = Math.round(price * 0.08 * 100) / 100,Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.059s,PASSED
+println(tax),Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.002s,PASSED
+assert pajak == tax,Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.002s,PASSED
+total = price + pajak,Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.004s,PASSED
+println(total),Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:29,0.003s,PASSED
+"total_price = getText(findTestObject(""Checkout/total_harga""))",Edge Chromium 127,,,06-08-2024 13:59:29,06-08-2024 13:59:30,0.355s,PASSED
+"total_price_rep = replace(""Total: $"", """").trim()",Edge Chromium 127,,,06-08-2024 13:59:30,06-08-2024 13:59:30,0.001s,PASSED
+total_price_double = Double.parseDouble(total_price_rep),Edge Chromium 127,,,06-08-2024 13:59:30,06-08-2024 13:59:30,0.002s,PASSED
+assert total == total_price_double,Edge Chromium 127,,,06-08-2024 13:59:30,06-08-2024 13:59:30,0.001s,PASSED
+"click(findTestObject(""Checkout/button_Finish""))",Edge Chromium 127,,,06-08-2024 13:59:30,06-08-2024 13:59:30,0.436s,PASSED
+,,,,,,,
+Test Cases/Products/TC-Product-AddCart-001,Edge Chromium 127,User ingin menambahkan 1 product ke dalam keranjang,,06-08-2024 13:59:30,06-08-2024 13:59:46,15.569s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 13:59:30,06-08-2024 13:59:43,13.333s,PASSED
+"click(findTestObject(""Products/add_to_chart_produk_1""))",Edge Chromium 127,,,06-08-2024 13:59:43,06-08-2024 13:59:44,0.359s,PASSED
+"verifyElementVisible(findTestObject(""Keranjang/alert_icon""), STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 13:59:44,06-08-2024 13:59:44,0.475s,PASSED
+"verifyElementNotPresent(findTestObject(""Products/add_to_chart_produk_1""), 0)",Edge Chromium 127,,,06-08-2024 13:59:44,06-08-2024 13:59:45,0.325s,PASSED
+"name_product = getText(findTestObject(""Detail Product/title_product""))",Edge Chromium 127,,,06-08-2024 13:59:45,06-08-2024 13:59:45,0.360s,PASSED
+"description_product = getText(findTestObject(""Products/description_product""))",Edge Chromium 127,,,06-08-2024 13:59:45,06-08-2024 13:59:45,0.348s,PASSED
+"product_price = getText(findTestObject(""Products/products_price""))",Edge Chromium 127,,,06-08-2024 13:59:45,06-08-2024 13:59:46,0.330s,PASSED
+data = new java.util.HashMap(),Edge Chromium 127,,,06-08-2024 13:59:46,06-08-2024 13:59:46,0.000s,PASSED
+"data.put(""name_product"", name_product)",Edge Chromium 127,,,06-08-2024 13:59:46,06-08-2024 13:59:46,0.001s,PASSED
+"data.put(""description_product"", description_product)",Edge Chromium 127,,,06-08-2024 13:59:46,06-08-2024 13:59:46,0.000s,PASSED
+"data.put(""product_price"", product_price)",Edge Chromium 127,,,06-08-2024 13:59:46,06-08-2024 13:59:46,0.001s,PASSED
+return data,Edge Chromium 127,,,06-08-2024 13:59:46,06-08-2024 13:59:46,0.000s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Remove-001,Edge Chromium 127,User meremove product pada keranjang,,06-08-2024 13:59:46,06-08-2024 14:00:03,17.323s,PASSED
+"callTestCase(findTestCase(""Keranjang/TC-Cart-Show-002""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 13:59:46,06-08-2024 14:00:03,16.774s,PASSED
+"click(findTestObject(""Keranjang/remove_button_from_cart""))",Edge Chromium 127,,,06-08-2024 14:00:03,06-08-2024 14:00:03,0.389s,PASSED
+,,,,,,,
+Test Cases/Keranjang/TC-Cart-Nav-001,Edge Chromium 127,user klik buttom Continue shoping,,06-08-2024 14:00:03,06-08-2024 14:00:25,21.922s,PASSED
+"callTestCase(findTestCase(""Keranjang/TC-Cart-Show-002""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 14:00:03,06-08-2024 14:00:21,17.443s,PASSED
+"click(findTestObject(""Keranjang/button_continue_shopping""))",Edge Chromium 127,,,06-08-2024 14:00:21,06-08-2024 14:00:21,0.442s,PASSED
+"verifyElementPresent(findTestObject(""Products/title_product""), 0)",Edge Chromium 127,,,06-08-2024 14:00:21,06-08-2024 14:00:25,3.831s,PASSED
+,,,,,,,
+Test Cases/Detail Product/TC-DetailProduct-Nav-001,Edge Chromium 127,User ingin kembali ke halaman produk,,06-08-2024 14:00:25,06-08-2024 14:00:42,17.117s,PASSED
+"callTestCase(findTestCase(""Detail Product/TC-DetailProduct-Show-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 14:00:25,06-08-2024 14:00:41,16.088s,PASSED
+"click(findTestObject(""Detail Product/button_back_to_products""))",Edge Chromium 127,,,06-08-2024 14:00:41,06-08-2024 14:00:41,0.388s,PASSED
+"verifyElementVisible(findTestObject(""Products/title_product""))",Edge Chromium 127,,,06-08-2024 14:00:41,06-08-2024 14:00:42,0.468s,PASSED
+,,,,,,,
+Test Cases/Detail Product/TC-DetailProduct-Show-001,Edge Chromium 127,User ingin menampilkan Detail Products,,06-08-2024 14:00:42,06-08-2024 14:00:58,16.516s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 14:00:42,06-08-2024 14:00:56,13.793s,PASSED
+"name_product = getText(findTestObject(""Keranjang/title_product""))",Edge Chromium 127,,,06-08-2024 14:00:56,06-08-2024 14:00:56,0.322s,PASSED
+"product_price = getText(findTestObject(""Products/products_price""))",Edge Chromium 127,,,06-08-2024 14:00:56,06-08-2024 14:00:56,0.345s,PASSED
+"description_product = getText(findTestObject(""Products/description_product""))",Edge Chromium 127,,,06-08-2024 14:00:56,06-08-2024 14:00:57,0.358s,PASSED
+"click(findTestObject(""Detail Product/title_product""))",Edge Chromium 127,,,06-08-2024 14:00:57,06-08-2024 14:00:57,0.450s,PASSED
+"detail_name_product = getText(findTestObject(""Detail Product/detail_name_product""))",Edge Chromium 127,,,06-08-2024 14:00:57,06-08-2024 14:00:58,0.447s,PASSED
+"detail_product_price = getText(findTestObject(""Products/detail_product_price""))",Edge Chromium 127,,,06-08-2024 14:00:58,06-08-2024 14:00:58,0.371s,PASSED
+"detail_description_product = getText(findTestObject(""Products/detail_description_product""))",Edge Chromium 127,,,06-08-2024 14:00:58,06-08-2024 14:00:58,0.374s,PASSED
+"verifyMatch(detail_name_product, name_product, false)",Edge Chromium 127,,,06-08-2024 14:00:58,06-08-2024 14:00:58,0.003s,PASSED
+"verifyMatch(detail_product_price, product_price, false)",Edge Chromium 127,,,06-08-2024 14:00:58,06-08-2024 14:00:58,0.002s,PASSED
+"verifyMatch(detail_description_product, description_product, false)",Edge Chromium 127,,,06-08-2024 14:00:58,06-08-2024 14:00:58,0.003s,PASSED
+,,,,,,,
+Test Cases/Products/TC-Product-Sort-001,Edge Chromium 127,User ingin mengurutkan nama produk dari A ke Z,,06-08-2024 14:00:58,06-08-2024 14:01:13,14.606s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 14:00:59,06-08-2024 14:01:12,12.941s,PASSED
+"selectOptionByValue(findTestObject(""Products/dropdown_menu""), ""az"", false)",Edge Chromium 127,,,06-08-2024 14:01:12,06-08-2024 14:01:13,0.635s,PASSED
+"dataList = findWebElements(findTestObject(""Object Repository/Products/list_products""), 10)",Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.334s,PASSED
+arrLastNameOri = [{}],Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.002s,PASSED
+arrLastNameSort = [{}],Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.000s,PASSED
+"for ([i = 0, i < dataList.size(), (i++)])",Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.110s,PASSED
+println(arrLastNameOri),Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.001s,PASSED
+println(arrLastNameSort),Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.003s,PASSED
+Arrays.sort(arrLastNameSort),Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.018s,PASSED
+assert arrLastNameOri == arrLastNameSort,Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:13,0.001s,PASSED
+,,,,,,,
+Test Cases/Products/TC-Product-Sort-002,Edge Chromium 127,User ingin mengurutkan product items berurutan nama Z-A (descending),,06-08-2024 14:01:13,06-08-2024 14:01:28,14.876s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 14:01:13,06-08-2024 14:01:27,13.182s,PASSED
+"selectOptionByValue(findTestObject(""Products/dropdown_menu""), ""za"", false)",Edge Chromium 127,,,06-08-2024 14:01:27,06-08-2024 14:01:27,0.729s,PASSED
+"dataList = findWebElements(findTestObject(""Object Repository/Products/list_products""), 10)",Edge Chromium 127,,,06-08-2024 14:01:27,06-08-2024 14:01:28,0.449s,PASSED
+arrLastNameOri = [{}],Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:28,0.001s,PASSED
+arrLastNameSort = [{}],Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:28,0.000s,PASSED
+"for ([i = 0, i < dataList.size(), (i++)])",Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:28,0.117s,PASSED
+println(arrLastNameOri),Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:28,0.001s,PASSED
+println(arrLastNameSort),Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:28,0.001s,PASSED
+"Arrays.sort(arrLastNameSort, Collections.reverseOrder())",Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:28,0.018s,PASSED
+assert arrLastNameOri == arrLastNameSort,Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:28,0.000s,PASSED
+,,,,,,,
+Test Cases/Products/TC-Product-Sort-003,Edge Chromium 127,User ingin mengurutkan produk berdasarkan price (low to high),,06-08-2024 14:01:28,06-08-2024 14:01:42,14.412s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 14:01:28,06-08-2024 14:01:41,12.784s,PASSED
+"selectOptionByValue(findTestObject(""Products/dropdown_menu""), ""lohi"", false)",Edge Chromium 127,,,06-08-2024 14:01:41,06-08-2024 14:01:42,0.669s,PASSED
+"dataList = findWebElements(findTestObject(""Object Repository/Products/list_price""), 10)",Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.436s,PASSED
+arrLastNameOri = [{}],Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.001s,PASSED
+arrLastNameSort = [{}],Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.001s,PASSED
+"for ([i = 0, i < dataList.size(), (i++)])",Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.101s,PASSED
+println(arrLastNameSort),Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.001s,PASSED
+println(arrLastNameOri),Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.001s,PASSED
+Arrays.sort(arrLastNameSort),Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.001s,PASSED
+assert arrLastNameOri == arrLastNameSort,Edge Chromium 127,,,06-08-2024 14:01:42,06-08-2024 14:01:42,0.000s,PASSED
+,,,,,,,
+Test Cases/Products/TC-Product-Sort-004,Edge Chromium 127,User ingin mengurutkan produk berdasarkan price (high to low),,06-08-2024 14:01:42,06-08-2024 14:01:58,15.328s,PASSED
+"callTestCase(findTestCase(""Login/TC-Login-Success-001""), [:], STOP_ON_FAILURE)",Edge Chromium 127,,,06-08-2024 14:01:43,06-08-2024 14:01:56,13.777s,PASSED
+"selectOptionByValue(findTestObject(""Products/dropdown_menu""), ""hilo"", false)",Edge Chromium 127,,,06-08-2024 14:01:56,06-08-2024 14:01:57,0.665s,PASSED
+"dataList = findWebElements(findTestObject(""Object Repository/Products/list_price""), 10)",Edge Chromium 127,,,06-08-2024 14:01:57,06-08-2024 14:01:58,0.462s,PASSED
+arrLastNameOri = [{}],Edge Chromium 127,,,06-08-2024 14:01:58,06-08-2024 14:01:58,0.000s,PASSED
+arrLastNameSort = [{}],Edge Chromium 127,,,06-08-2024 14:01:58,06-08-2024 14:01:58,0.001s,PASSED
+"for ([i = 0, i < dataList.size(), (i++)])",Edge Chromium 127,,,06-08-2024 14:01:58,06-08-2024 14:01:58,0.113s,PASSED
+println(arrLastNameSort),Edge Chromium 127,,,06-08-2024 14:01:58,06-08-2024 14:01:58,0.001s,PASSED
+println(arrLastNameOri),Edge Chromium 127,,,06-08-2024 14:01:58,06-08-2024 14:01:58,0.002s,PASSED
+"Arrays.sort(arrLastNameSort, Collections.reverseOrder())",Edge Chromium 127,,,06-08-2024 14:01:58,06-08-2024 14:01:58,0.001s,PASSED
+assert arrLastNameOri == arrLastNameSort,Edge Chromium 127,,,06-08-2024 14:01:58,06-08-2024 14:01:58,0.001s,PASSED
